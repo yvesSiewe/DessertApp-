@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="stle.css">
+  <title>Frontend Mentor | Product list with cart</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <main class="flex flex-col  lg:flex-row justify-evenly px-20 py-10 ">
+    <div class="overlay" id="myOverlay">
+      <div class="contPup">
+        <div class="popup flex flex-col bg-white gap-6 rounded-lg p-10 md:p-5">
+          <img src="./assets/images/icon-order-confirmed.svg" class="w-10" alt="">
+          <div>
+            <h1 class="text-black font-bold text-2xl">Order Confirmed</h1>
+            <span class="text-sm text-rose-900">we hope you enjoy your food!</span>
+          </div>
+          <section class="flex flex-col sec p-3 rounded-md md:p-2"></section>
+          <button class="w-full py-2 rounded-full">Start New Order</button>
+        </div>
+      </div>
+    </div>
+    <section class="flex flex-col gap-5 DessertS">
+      <h1 class="font-bold text-3xl">Dessert</h1>
+      <div class="flex flex-wrap container gap-5">
+        <div class="loader-container">
+          <div class="loader"></div>
+        </div>
+      </div>
+    </section>
+    <article class="">
+      <div class="facture-container p-5 bg-white rounded-md">
+        <h2 class="font-semibold text-xl mb-2">Your Cart(<span class="numberDesert"></span>) </h2>
+        <div class=" flex flex-col items-center empty">
+          <img src="./assets/images/illustration-empty-cart.svg" class="w-30" alt="">
+          <span>Your added  item will appear here</span>
+        </div>
+        <div class="desserContainer flex flex-col gap-3 w-full">
+          <section class="dessertInfo w-full"></section>
+          <div class="w-full flex justify-between">Order total <span class="prixTotal text-xl font-extrabold"></span></div>
+          <div class="flex items-center justify-center p-1.5 text-sm gap-1 bg-rose-100"><img src="./assets/images/icon-carbon-neutral.svg" alt="">This is a<span class="bold">carbon-neutral</span>delivery</div>
+          <button class="confirm p-1 rounded-2xl">Confirm Order</button>
+        </div>
+      </div>
+    </article>
+  </main>
+  <script src="./app.js" type="module" ></script>
+</body>
+</html>
